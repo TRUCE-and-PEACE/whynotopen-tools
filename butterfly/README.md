@@ -53,10 +53,10 @@ an incomplete analysis is not a safety verdict.
 
 ```sh
 # Linux / macOS
-curl -fsSL https://opengadget.dev/butterfly | sh
+curl -fsSL https://[NEW DOMAIN]/butterfly | sh
 ```
 
 ```powershell
 # Windows PowerShell
-irm https://opengadget.dev/butterfly | iex
+irm https://[NEW DOMAIN]/butterfly | iex
 ```

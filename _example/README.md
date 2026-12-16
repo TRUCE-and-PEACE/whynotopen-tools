@@ -25,6 +25,6 @@ mytool --help
 ### Update
 
 ```sh
-curl -sS https://opengadget.dev/mytool | sh
+curl -sS https://[NEW DOMAIN]/mytool | sh
 ```
 

@@ -27,5 +27,5 @@ pnpm install
 ### Update
 
 ```sh
-curl -sS https://opengadget.dev/bunpm | sh
+curl -sS https://[NEW DOMAIN]/bunpm | sh
 ```

@@ -1,11 +1,11 @@
 <div align="center">
 
-# og-tools
+# yvtools-tools
 
-### Official tool registry for [opengadget.dev](https://opengadget.dev)
+### Official tool registry for [[NEW DOMAIN]](https://[NEW DOMAIN])
 
-[![Website](https://img.shields.io/badge/catalog-opengadget.dev-b5f23d?style=flat-square&logo=cloudflarepages&logoColor=black)](https://opengadget.dev)
-[![Platform](https://img.shields.io/badge/platform-opengadget.dev-18181b?style=flat-square&logo=github)](https://github.com/TRUCE-and-PEACE/opengadget.dev)
+[![Website](https://img.shields.io/badge/catalog-[NEW DOMAIN]-b5f23d?style=flat-square&logo=cloudflarepages&logoColor=black)](https://[NEW DOMAIN])
+[![Platform](https://img.shields.io/badge/platform-[NEW DOMAIN]-18181b?style=flat-square&logo=github)](https://github.com/TRUCE-and-PEACE/yvtools)
 [![Zero Sudo](https://img.shields.io/badge/sudo-never%20required-2f7d14?style=flat-square)](#)
 
 </div>
@@ -21,14 +21,14 @@
                                                             v
                                                    +------------------+
                                                    |     Live on      |
-                                                   |  opengadget.dev  |
+                                                   |  [NEW DOMAIN]  |
                                                    +------------------+
 ```
 
 ---
 
 > [!TIP]
-> **Free One-Line Installer for Your CLI Tool:** Built a developer tool and don't want to buy a domain or maintain hosting? Add 1 folder here and share `curl -sSL opengadget.dev/<your-tool> | sh` and `irm opengadget.dev/<your-tool> | iex` for free.
+> **Free One-Line Installer for Your CLI Tool:** Built a developer tool and don't want to buy a domain or maintain hosting? Add 1 folder here and share `curl -sSL [NEW DOMAIN]/<your-tool> | sh` and `irm [NEW DOMAIN]/<your-tool> | iex` for free.
 
 ---
 
@@ -36,10 +36,10 @@
 
 ```sh
 # macOS / Linux (sh, bash, zsh)
-curl -sSL opengadget.dev/<tool> | sh
+curl -sSL [NEW DOMAIN]/<tool> | sh
 
 # Windows PowerShell
-irm opengadget.dev/<tool> | iex
+irm [NEW DOMAIN]/<tool> | iex
 ```
 
 ---
@@ -62,6 +62,6 @@ Every tool lives in **one folder** at the root of this repository:
 2. Fill in `README.md`, `releases.conf`, `install.sh`, and `install.ps1`.
 3. Open a Pull Request against `main`.
 4. CI automatically validates your folder structure, metadata, and zero-`sudo` rules.
-5. Once reviewed and merged by a maintainer, `https://opengadget.dev/<tool-slug>` and the one-line installers go live in ~30 seconds.
+5. Once reviewed and merged by a maintainer, `https://[NEW DOMAIN]/<tool-slug>` and the one-line installers go live in ~30 seconds.
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full checklist and rules.

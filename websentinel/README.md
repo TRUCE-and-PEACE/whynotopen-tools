@@ -43,5 +43,5 @@ websentinel --version
 ### Update
 
 ```sh
-curl -sS https://opengadget.dev/websentinel | sh
+curl -sS https://[NEW DOMAIN]/websentinel | sh
 ```

@@ -27,5 +27,5 @@ uvpip freeze
 ### Update
 
 ```sh
-curl -sS https://opengadget.dev/uvpip | sh
+curl -sS https://[NEW DOMAIN]/uvpip | sh
 ```
