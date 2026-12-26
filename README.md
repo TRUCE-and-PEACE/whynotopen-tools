@@ -1,6 +1,6 @@
 <div align="center">
 
-# whynotopen-tools
+# WNO-tools
 
 ### Official tool registry for [whynotopen.com](https://whynotopen.com)
 
