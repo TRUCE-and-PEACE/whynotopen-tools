@@ -102,9 +102,9 @@ jobs:
           }
 
           const lines = [
-            '<!-- yvtools-tools-validator -->',
+            '<!-- whynotopen-tools-validator -->',
             errors.length === 0
-              ? '### ✅ All yvtools rules passed — ready for maintainer review!'
+              ? '### ✅ All whynotopen rules passed — ready for maintainer review!'
               : '### ❌ Validation failed — please fix the issues below',
             '',
             `- **Validated tool(s):** ${validated.length ? validated.map((s) => `\`${s}\``).join(', ') : '_none_'}`,
@@ -143,7 +143,7 @@ jobs:
             const fs = require('node:fs');
             if (!fs.existsSync('pr-report.md')) return;
             const body = fs.readFileSync('pr-report.md', 'utf8');
-            const marker = '<!-- yvtools-tools-validator -->';
+            const marker = '<!-- whynotopen-tools-validator -->';
             const { data: comments } = await github.rest.issues.listComments({
               owner: context.repo.owner,
               repo: context.repo.repo,

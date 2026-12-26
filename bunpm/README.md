@@ -27,5 +27,5 @@ pnpm install
 ### Update
 
 ```sh
-curl -sS https://[NEW DOMAIN]/bunpm | sh
+curl -sS https://whynotopen.com/bunpm | sh
 ```

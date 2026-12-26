@@ -27,5 +27,5 @@ uvpip freeze
 ### Update
 
 ```sh
-curl -sS https://[NEW DOMAIN]/uvpip | sh
+curl -sS https://whynotopen.com/uvpip | sh
 ```

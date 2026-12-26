@@ -1,11 +1,11 @@
 <div align="center">
 
-# yvtools-tools
+# whynotopen-tools
 
-### Official tool registry for [[NEW DOMAIN]](https://[NEW DOMAIN])
+### Official tool registry for [whynotopen.com](https://whynotopen.com)
 
-[![Website](https://img.shields.io/badge/catalog-[NEW DOMAIN]-b5f23d?style=flat-square&logo=cloudflarepages&logoColor=black)](https://[NEW DOMAIN])
-[![Platform](https://img.shields.io/badge/platform-[NEW DOMAIN]-18181b?style=flat-square&logo=github)](https://github.com/TRUCE-and-PEACE/yvtools)
+[![Website](https://img.shields.io/badge/catalog-whynotopen.com-b5f23d?style=flat-square&logo=cloudflarepages&logoColor=black)](https://whynotopen.com)
+[![Platform](https://img.shields.io/badge/platform-whynotopen.com-18181b?style=flat-square&logo=github)](https://github.com/TRUCE-and-PEACE/whynotopen)
 [![Zero Sudo](https://img.shields.io/badge/sudo-never%20required-2f7d14?style=flat-square)](#)
 
 </div>
@@ -21,14 +21,14 @@
                                                             v
                                                    +------------------+
                                                    |     Live on      |
-                                                   |  [NEW DOMAIN]  |
+                                                   |  whynotopen.com  |
                                                    +------------------+
 ```
 
 ---
 
 > [!TIP]
-> **Free One-Line Installer for Your CLI Tool:** Built a developer tool and don't want to buy a domain or maintain hosting? Add 1 folder here and share `curl -sSL [NEW DOMAIN]/<your-tool> | sh` and `irm [NEW DOMAIN]/<your-tool> | iex` for free.
+> **Free One-Line Installer for Your CLI Tool:** Built a developer tool and don't want to buy a domain or maintain hosting? Add 1 folder here and share `curl -sSL whynotopen.com/<your-tool> | sh` and `irm whynotopen.com/<your-tool> | iex` for free.
 
 ---
 
@@ -36,10 +36,10 @@
 
 ```sh
 # macOS / Linux (sh, bash, zsh)
-curl -sSL [NEW DOMAIN]/<tool> | sh
+curl -sSL whynotopen.com/<tool> | sh
 
 # Windows PowerShell
-irm [NEW DOMAIN]/<tool> | iex
+irm whynotopen.com/<tool> | iex
 ```
 
 ---
@@ -62,6 +62,6 @@ Every tool lives in **one folder** at the root of this repository:
 2. Fill in `README.md`, `releases.conf`, `install.sh`, and `install.ps1`.
 3. Open a Pull Request against `main`.
 4. CI automatically validates your folder structure, metadata, and zero-`sudo` rules.
-5. Once reviewed and merged by a maintainer, `https://[NEW DOMAIN]/<tool-slug>` and the one-line installers go live in ~30 seconds.
+5. Once reviewed and merged by a maintainer, `https://whynotopen.com/<tool-slug>` and the one-line installers go live in ~30 seconds.
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full checklist and rules.

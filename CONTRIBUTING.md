@@ -1,6 +1,6 @@
-# Contributing a Tool to [NEW DOMAIN]
+# Contributing a Tool to whynotopen.com
 
-Every tool on **[NEW DOMAIN]** is a single folder in this repository (`TRUCE-and-PEACE/yvtools-tools`).
+Every tool on **whynotopen.com** is a single folder in this repository (`TRUCE-and-PEACE/whynotopen-tools`).
 
 ## 1. Copy `_example/`
 
@@ -22,5 +22,5 @@ Create a lowercase folder `<tool-slug>/` matching `^[a-z0-9][a-z0-9_-]{0,63}$` w
 
 ## 3. Open a Pull Request
 
-The PR check validates your folder structure, frontmatter, and `releases.conf`. Once merged to `main`, Cloudflare Pages automatically rebuilds `https://[NEW DOMAIN]` so your tool page, OpenGraph card, and one-line installers go live right away.
+The PR check validates your folder structure, frontmatter, and `releases.conf`. Once merged to `main`, Cloudflare Pages automatically rebuilds `https://whynotopen.com` so your tool page, OpenGraph card, and one-line installers go live right away.
 

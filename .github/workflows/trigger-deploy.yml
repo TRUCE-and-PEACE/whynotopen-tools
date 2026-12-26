@@ -1,4 +1,4 @@
-name: Trigger [NEW DOMAIN] Rebuild
+name: Trigger whynotopen.com Rebuild
 
 on:
   push:
@@ -17,5 +17,5 @@ jobs:
             exit 0
           fi
           curl --proto '=https' --tlsv1.2 -fsS -X POST "$CF_DEPLOY_HOOK_URL"
-          echo "Triggered [NEW DOMAIN] Cloudflare Pages rebuild."
+          echo "Triggered whynotopen.com Cloudflare Pages rebuild."
 
