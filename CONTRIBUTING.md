@@ -1,6 +1,6 @@
 # Contributing a Tool to whynotopen.com
 
-Every tool on **whynotopen.com** is a single folder in this repository (`TRUCE-and-PEACE/whynotopen-tools`).
+Every tool on **whynotopen.com** is a single folder in this repository (`TRUCE-and-PEACE/wno-tools`).
 
 ## 1. Copy `_example/`
 
